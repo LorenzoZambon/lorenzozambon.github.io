@@ -29,4 +29,4 @@ Forecasting models for intermittent time series, in the fable framework.
 
 Bayesian exponential smoothing (ETS) models that account for both parameter and model uncertainty.
 
-[GitHub](https://github.com/LorenzoZambon/BayesETS)
+[CRAN](https://CRAN.R-project.org/package=BayesETS) · [GitHub](https://github.com/LorenzoZambon/BayesETS)
